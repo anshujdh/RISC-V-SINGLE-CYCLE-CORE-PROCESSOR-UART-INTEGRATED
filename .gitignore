@@ -1,0 +1,32 @@
+﻿# Vivado generated directories
+.Xil/
+.cache/
+.hw/
+.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+
+# Simulation outputs
+*.vvp
+*.vcd
+*.wdb
+*.jou
+*.log
+*.pb
+*.rpx
+
+# Generated executables and temporary files
+*.exe
+*.out
+*.bak
+*.tmp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Keep important Vivado run logs
+!reports/synthesis/runme.log
+!reports/implementation/runme.log

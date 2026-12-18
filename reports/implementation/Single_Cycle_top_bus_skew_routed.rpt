@@ -1,0 +1,16 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Fri Dec 18 16:50:33 2026
+| Host         : LAPTOP-MON4NMFR running 64-bit major release  (build 9200)
+| Command      : report_bus_skew -warn_on_violation -file Single_Cycle_top_bus_skew_routed.rpt -pb Single_Cycle_top_bus_skew_routed.pb -rpx Single_Cycle_top_bus_skew_routed.rpx
+| Design       : Single_Cycle_top
+| Device       : 7k70t-fbv676
+| Speed File   : -1  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Bus Skew Report
+
+No bus skew constraints
+
